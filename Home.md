@@ -5,8 +5,6 @@
 ## Github Wikiの目次
 * [[for beginners]]
 * [[history]]
-* communications
-* resources
 
 ### 技術メモ、ポエム
 
