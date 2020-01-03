@@ -61,14 +61,18 @@ FPGAのプログラムにはVerilog HDLやSystemVerilog等のHDL(ハードウェ
 ### Verilog HDL入門
 ここではHDLの1つであるVerilog HDLの書き方を解説します。  
 以下は半加算器の論理式と真理値表です。
-C = A and B  
-S = A xor B  
+
+C = A and B
+
+S = A xor B
+
 |A|B|C|S|
-|-|-|-|-|
+|---|---|---|---|
 |0|0|0|0|
 |0|1|0|1|
 |1|0|0|1|
 |1|1|1|0|
+
 以下のコードはVerilog HDLで書いた半加算器のコードです。 
 ```c:
 module HalfAdder(A, B, S, C);
