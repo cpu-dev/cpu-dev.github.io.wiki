@@ -4,13 +4,13 @@
   
 ## Github Wikiの目次
 * for beginners
-* [history](https://github.com/cpu-dev/cpu-dev.github.io/wiki/history)
+* [[history]]
 * communications
 * resources
 
 ### 技術メモ、ポエム
 
 ### 参考資料など
-* [CPU製作に役立つ資料]
+* [[CPU製作に役立つ資料]]
 
 ### 編集者の自己紹介
