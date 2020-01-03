@@ -14,5 +14,5 @@
 - [慶應義塾大学天野先生の授業用ページ](http://am.ics.keio.ac.jp/wp/lectures/)
 - [verilog hdl入門](http://www.hirokinakaharaoboe.net/pdf/DE0_tutorial_1.pdf)
     - URLのDE0_tutorial_[number].pdfのnumberを変えると別の回の資料がみれます
-- [Great Ideas in Computer Architecture (Machine Structures) 、UCバークレーの授業資料です](https://cs61c.org/)
-- [International Symposium on Computer Architectureというコンピュータアーキテクチャの国際会議のページです](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)
+- [Great Ideas in Computer Architecture (Machine Structures)](https://cs61c.org/)　UCバークレーの授業資料です
+- [International Symposium on Computer Architecture](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)　コンピュータアーキテクチャの国際会議のページです
