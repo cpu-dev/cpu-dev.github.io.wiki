@@ -11,6 +11,6 @@
 ### 技術メモ、ポエム
 
 ### 参考資料など
-* [CPU製作に役立つ資料](https://github.com/cpu-dev/cpu-dev.github.io/wiki/CPU%E8%A3%BD%E4%BD%9C%E3%81%AB%E5%BD%B9%E7%AB%8B%E3%81%A4%E6%9C%AC)
+* [CPU製作に役立つ資料]
 
 ### 編集者の自己紹介
