@@ -1,3 +1,5 @@
+## 書籍
+
 |書名|著者名|出版社|ひとこと|
 |---|------|----|--------|
 |CPUの創りかた|渡波 郁|毎日コミュニケーションズ|ハードウェアに全く馴染みのない人はここから読むといいかも|
@@ -7,3 +9,10 @@
 |12ステップで作る組込みOS自作入門|坂井 弘亮|カットシステム|CPUにどのような機能があったらいいかを知るのに、OS製作は役に立ちます|
 |独自CPU開発で学ぶコンピュータのしくみ|伊藤 剛浩, 川田 裕貴|秀和システム|CPUマニアの書いたアツい本です|
 |コンピュータアーキテクチャ[第6版]定量的アプローチ|ジョン L ヘネシー (著), デイビッド A パターソン (著), 中條 拓伯 (翻訳), 天野 英晴 (翻訳), 鈴木 貢 (翻訳)|星雲社|コンピュータアーキテクチャの定量的議論のための本です。研究者入門の一冊?|
+
+## web資料
+- [慶應義塾大学天野先生の授業用ページ](http://am.ics.keio.ac.jp/wp/lectures/)
+- [verilog hdl入門](http://www.hirokinakaharaoboe.net/pdf/DE0_tutorial_1.pdf)
+    - URLのDE0_tutorial_[number].pdfのnumberを変えると別の回の資料がみれます
+- [Great Ideas in Computer Architecture (Machine Structures) 、UCバークレーの授業資料です](https://cs61c.org/)
+- [International Symposium on Computer Architectureというコンピュータアーキテクチャの国際会議のページです](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)
