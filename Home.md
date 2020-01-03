@@ -3,7 +3,7 @@
 自作CPU研究会は、自作CPUに関心がある人が自作CPUにまつわる事柄について議論したり質問したりすることができる場所として設立しました。  
   
 ## Github Wikiの目次
-* for beginners
+* [[for beginners]]
 * [[history]]
 * communications
 * resources
