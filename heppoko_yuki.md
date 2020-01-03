@@ -1,0 +1,3 @@
+- 自作CPUと自作OSが趣味のコンピュータヲタク
+- [Twitter](https://twitter.com/heppoko_yuki)
+- [profile.uefi.jp](https://profile.uefi.jp)
