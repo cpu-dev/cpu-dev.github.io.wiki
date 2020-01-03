@@ -1,0 +1,3 @@
+- FPGAとCPUでヘテロジニアスなオタク
+- [Twitter](https://twitter.com/Cra2yPierr0t)
+- [GitHub](https://github.com/Cra2yPierr0t)
