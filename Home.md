@@ -4,6 +4,6 @@
   
 ## Github Wikiの目次
 * for beginners
-* history
+* [history](https://github.com/cpu-dev/cpu-dev.github.io/wiki/history)
 * communications
 * resources
