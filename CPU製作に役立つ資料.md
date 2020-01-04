@@ -16,3 +16,4 @@
     - URLのDE0_tutorial_[number].pdfのnumberを変えると別の回の資料がみれます
 - [Great Ideas in Computer Architecture (Machine Structures)](https://cs61c.org/)　UCバークレーの授業資料です
 - [International Symposium on Computer Architecture](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)　コンピュータアーキテクチャの国際会議のページです
+- [デジタル・デザイン・ノート](http://zakii.la.coocan.jp/index.htm) デジタル回路周りの役に立つ記述がたくさんあります。
