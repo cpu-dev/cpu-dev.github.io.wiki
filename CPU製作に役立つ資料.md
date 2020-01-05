@@ -9,11 +9,18 @@
 |12ステップで作る組込みOS自作入門|坂井 弘亮|カットシステム|CPUにどのような機能があったらいいかを知るのに、OS製作は役に立ちます|
 |独自CPU開発で学ぶコンピュータのしくみ|伊藤 剛浩, 川田 裕貴|秀和システム|CPUマニアの書いたアツい本です|
 |コンピュータアーキテクチャ[第6版]定量的アプローチ|ジョン L ヘネシー (著), デイビッド A パターソン (著), 中條 拓伯 (翻訳), 天野 英晴 (翻訳), 鈴木 貢 (翻訳)|星雲社|コンピュータアーキテクチャの定量的議論のための本です。研究者入門の一冊?|
+| LSI設計の基本 RTL設計スタイルガイド Verilog HDL編|株式会社エッチ・ディー・ラボ|BookWay書店|名書中の名書なSTARCのアレです。Verilogの地雷から命を救う形をしています|
+|Advanced FPGA Design|Steve Kilts (著)|Wiley-IEEE Press|読んでおくとFPGAにインテグする時に命が助かります。ジワジワと有り難みがわかる本なので、個人的には読み始めるのは早ければ早い方が良いと思ってます|
+|FPGAの内容が薄い本|ひでみ|AQUAXIS(アクアシズ)|タイトル詐欺の薄くない本。Chisel等の情報が少ない箇所の日本語情報を得たかったらこれぐらいしかないです。|
 
 ## web資料
 - [慶應義塾大学天野先生の授業用ページ](http://am.ics.keio.ac.jp/wp/lectures/)
 - [verilog hdl入門](http://www.hirokinakaharaoboe.net/pdf/DE0_tutorial_1.pdf)
     - URLのDE0_tutorial_[number].pdfのnumberを変えると別の回の資料がみれます
-- [Great Ideas in Computer Architecture (Machine Structures)](https://cs61c.org/)　UCバークレーの授業資料です
-- [International Symposium on Computer Architecture](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)　コンピュータアーキテクチャの国際会議のページです
+- [Great Ideas in Computer Architecture (Machine Structures)](https://cs61c.org/) UCバークレーの授業資料です
+- [International Symposium on Computer Architecture](http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=80844&copyownerid=72883)
+ コンピュータアーキテクチャの国際会議のページです
 - [デジタル・デザイン・ノート](http://zakii.la.coocan.jp/index.htm) デジタル回路周りの役に立つ記述がたくさんあります。
+- [Verilog-recs](http://www.darwin.esys.tsukuba.ac.jp/home/ohyou/verilog) 
+- [IEEE1364-2005](https://ieeexplore.ieee.org/document/1620780) Verilog 2005の仕様書
+- [IEEE1800-2012](https://ieeexplore.ieee.org/document/6469140) SystemVerilogの仕様書
