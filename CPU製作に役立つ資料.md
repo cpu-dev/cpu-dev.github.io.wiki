@@ -12,6 +12,7 @@
 | LSI設計の基本 RTL設計スタイルガイド Verilog HDL編|株式会社エッチ・ディー・ラボ|BookWay書店|名書中の名書なSTARCのアレです。Verilogの地雷から命を救う形をしています|
 |Advanced FPGA Design|Steve Kilts (著)|Wiley-IEEE Press|読んでおくとFPGAにインテグする時に命が助かります。ジワジワと有り難みがわかる本なので、個人的には読み始めるのは早ければ早い方が良いと思ってます|
 |FPGAの内容が薄い本|ひでみ|AQUAXIS(アクアシズ)|タイトル詐欺の薄くない本。Chisel等の情報が少ない箇所の日本語情報を得たかったらこれぐらいしかないです。|
+|Chiselを始めたい人に読んでほしい本|だいにんぎょー|[だいにんぎょー](https://diningyo.booth.pm/)|CPUに直接関係する本ではありませんが、ハードウェア設計言語Chiselを解説した（今のところ数少ない）日本語の本です。|
 
 ## web資料
 - [慶應義塾大学天野先生の授業用ページ](http://am.ics.keio.ac.jp/wp/lectures/)
