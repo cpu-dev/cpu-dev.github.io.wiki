@@ -52,6 +52,7 @@
 ## sample program
 
 ### fibonatti
+検証済み！
 ```c
     ldih 0
     ldil 7
