@@ -7,8 +7,9 @@
 * [[history]]
 
 ### 技術メモ、ポエム
+
+### 教育用8bitアーキテクチャ「jacaranda-8」
 * [[jacaranda-8_ISA_draft]]
-  * 教育用8bitアーキテクチャ
 
 ### 参考資料など
 * [[CPU製作に役立つ資料]]
