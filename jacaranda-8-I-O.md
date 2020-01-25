@@ -73,6 +73,6 @@ je r3 // while(busy_flag == 1);
 st r0, r1 // UTD = 0xAA;
 ldih 1
 ldil b
-endless:
+//endless:
 jmp r3 // jmp endless
 ```
