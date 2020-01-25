@@ -1,7 +1,7 @@
 このページではjacaranda-8にI/Oの機能を追加していく。
 
 ## UARTモジュールをつくる
-//TODO
+// TODO
 
 ## UART TXをしてみる
 jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつくります。
@@ -9,9 +9,9 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 
 |address|description|note|
 |-------|-----------|----|
-|255|UART FLAG REGISTER 1||
-|254|UART FLAG REGISTER 2|read only|
-|253|UART TX DATA||
+|255|UART FLAG REGISTER 1(UFR1)||
+|254|UART FLAG REGISTER 2(UFR2)|read only|
+|253|UART TX DATA(UTD)||
 
 ### UART FLAG REGISTER 1(UFR1)
 
@@ -31,46 +31,48 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 
 |flag_name|description|
 |---------|-----------|
-|busy_flag|busy flag. txが送信中であるとき、busy_flagは1となります。busy_flagが1のときにUART TX DATAへ書き込むのは禁止されています。|
+|busy_flag|busy flag. txが送信中であるとき、busy_flagは1となります。busy_flagが1のときにUTDへ書き込むのは禁止されています。|
 
 verilogを簡単に書くため、flagレジスタを2つ用意し一方はread onlyとしています。
 
 ### UFR1のデータパス
-//todo
+// TODO
 
 ### UFR2のデータパス
-//todo
+// TODO
 
 ### UART TX DATAのデータパス
-//todo
+// TODO
 
 ### UART TXのためのサンプルプログラム
 
-```
+```c
 ldih 0
 ldil 1
 mov r0, r3
 ldih f
 ldil f
-st r0, r3
+st r0, r3 // UFR1 = 0b00000001;
 ldih a
 ldil a
-mov r0, r3
+mov r0, r3 // r0 = 0xAA;
 ldih f
 ldil d
-mov r1, r3
+mov r1, r3 // r1 = UTD;
+//loop
 ldih f
 ldil e
-ld r2, r3
+ld r2, r3 // r2 = UFR2;
 ldih 0
 ldil 1
-and r2, r3
-cmp r2, r3
+and r2, r3 // r2 = UFR2 & 0b00000001;
+cmp r2, r3 // busy_flag == 1
 ldih 0
-ldil 5
-je r3
-st r0, r1
+ldil e
+je r3 // while(busy_flag == 1);
+st r0, r1 // UTD = 0xAA;
 ldih 1
 ldil b
-jmp r3
+endless:
+jmp r3 // jmp endless
 ```
