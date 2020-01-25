@@ -30,6 +30,7 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 |reserved|busy_flag|
 
 |flag_name|description|
+|---------|-----------|
 |busy_flag|busy flag. txが送信中であるとき、busy_flagは1となります。busy_flagが1のときにtx_dataへ書き込むのは禁止されています。|
 
 verilogを簡単に書くため、flagレジスタを2つ用意し一方はread onlyとしています。
