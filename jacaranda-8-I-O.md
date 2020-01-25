@@ -22,3 +22,14 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 |flag name|description|
 |---------|-----------|
 |tx_en|tx enable flag. tx_enが1のときUART TXは有効です|
+
+### UART FLAG REGISTER 2(UFR2)
+
+|7-1|0|
+|---|-|
+|reserved|busy_flag|
+
+|flag_name|description|
+|busy_flag|busy flag. txが送信中であるとき、busy_flagは1となります。busy_flagが1のときにtx_dataへ書き込むのは禁止されています。|
+
+verilogを簡単に書くため、flagレジスタを2つ用意し一方はread onlyとしています。
