@@ -59,7 +59,7 @@ mov r0, r3 // r0 = 0xAA;
 ldih f
 ldil d
 mov r1, r3 // r1 = UTD;
-//loop
+//loop:
 ldih f
 ldil e
 ld r2, r3 // r2 = UFR2;
