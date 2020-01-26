@@ -71,7 +71,7 @@ and r2, r3 // r2 = UFR2 & 0b00000001;
 cmp r2, r3 // r2 = busy_flag == 1
 ldih 0
 ldil c
-je r3 // jmp check_busy
+je r3 // je check_busy
 st r0, r1 // UTD = 'A';
 ldih 0
 ldil 6
