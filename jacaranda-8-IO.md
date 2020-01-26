@@ -57,6 +57,8 @@ st r0, r3 // tx_en = 1;
 ldih 4
 ldil 1
 mov r0, r3 // r0 = 'A';
+//check_busy:
+// while(busy_flag == 1);
 ldih f
 ldil d
 mov r1, r3 // r1 = UTD;
@@ -69,7 +71,7 @@ and r2, r3 // r2 = UFR2 & 0b00000001;
 cmp r2, r3 // r2 = busy_flag == 1
 ldih 0
 ldil c
-je r3 // while(busy_flag == 1);
+je r3 // jmp check_busy
 st r0, r1 // UTD = 'A';
 ldih 0
 ldil 6
