@@ -15,22 +15,24 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 
 ### UART FLAG REGISTER 1(UFR1)
 
-|7-1|0|
-|---|-|
-|reserved|tx_en|
+|7-1|1|0|
+|---|-|-|
+|reserved|rx_en|tx_en|
 
 |flag name|description|
 |---------|-----------|
+|rx_en|rx enable flag. rx_enが1のときUART RXは有効です|
 |tx_en|tx enable flag. tx_enが1のときUART TXは有効です|
 
 ### UART FLAG REGISTER 2(UFR2)
 
-|7-1|0|
-|---|-|
-|reserved|busy_flag|
+|7-1|1|0|
+|---|-|-|
+|reserved|receive_flag|busy_flag|
 
 |flag_name|description|
 |---------|-----------|
+|receive_flag|receive flag. rxが受信完了すると、receive_flagは1となります。|
 |busy_flag|busy flag. txが送信中であるとき、busy_flagは1となります。busy_flagが1のときにUTDへ書き込むのは禁止されています。|
 
 verilogを簡単に書くため、flagレジスタを2つ用意し一方はread onlyとしています。
