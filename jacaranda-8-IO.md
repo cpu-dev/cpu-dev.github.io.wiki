@@ -12,6 +12,7 @@ jacaranda-8のメモリ空間上にUART TXのコンフィグ用MMIO領域をつ�
 |255|UART FLAG REGISTER 1(UFR1)||
 |254|UART FLAG REGISTER 2(UFR2)|read only|
 |253|UART TX DATA(UTD)||
+|252|UART RX DATA(URD)|read only|
 
 ### UART FLAG REGISTER 1(UFR1)
 
