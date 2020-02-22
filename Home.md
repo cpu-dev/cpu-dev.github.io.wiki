@@ -11,6 +11,7 @@
 ### 教育用8bitアーキテクチャ「jacaranda-8」
 * [[jacaranda-8_ISA_draft]]
 * [[jacaranda-8 IO]]
+* [[jacaranda-8_TODO]]
 
 ### 参考資料など
 * [[CPU製作に役立つ資料]]
