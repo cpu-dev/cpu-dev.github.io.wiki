@@ -1,4 +1,13 @@
 このページではjacaranda-8にI/Oの機能を追加していく。
+## jacaranda-8のMemory Map
+|address|description|note|
+|-------|-----------|----|
+|255|UART FLAG REGISTER 1(UFR1)||
+|254|UART FLAG REGISTER 2(UFR2)|read only|
+|253|UART TX DATA(UTD)||
+|252|UART RX DATA(URD)|read only|
+|251|LED IO||
+|250|interrupt vector||
 
 ## UARTモジュールをつくる
 // TODO
