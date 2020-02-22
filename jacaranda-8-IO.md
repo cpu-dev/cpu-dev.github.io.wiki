@@ -8,6 +8,7 @@
 |252|UART RX DATA(URD)|read only|
 |251|LED IO||
 |250|interrupt vector||
+|249|LED state||
 
 ## UARTモジュールをつくる
 // TODO
