@@ -9,6 +9,7 @@
 |251|LED IO||
 |250|interrupt vector||
 |249|LED state||
+|248|7seg_out||
 
 ## UARTモジュールをつくる
 // TODO
