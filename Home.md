@@ -9,9 +9,9 @@
 ### 技術メモ、ポエム
 
 ### 教育用8bitアーキテクチャ「jacaranda-8」
-* [[jacaranda-8_ISA_draft]]
-* [[jacaranda-8_IO]]
-* [[jacaranda-8_TODO]]
+* [[jacaranda_8_ISA_draft]]
+* [[jacaranda_8_IO]]
+* [[jacaranda_8_TODO]]
 
 ### 参考資料など
 * [[CPU製作に役立つ資料]]
