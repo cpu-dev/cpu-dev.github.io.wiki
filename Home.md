@@ -12,6 +12,7 @@
 * [[jacaranda_8_ISA_draft]]
 * [[jacaranda_8_IO]]
 * [[jacaranda_8_TODO]]
+* [[jacaranda_8_assembler]]
 
 ### 参考資料など
 * [[CPU製作に役立つ資料]]
