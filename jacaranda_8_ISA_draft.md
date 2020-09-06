@@ -7,7 +7,7 @@
 |reg-imm load/store|op[3:0] imm[3:0]|
 |reg-reg mov|op[3:0] rd[1:0] rs[1:0]|
 |reg-reg cal|op[3:0] rd[1:0] rs[1:0]|
-|jump/branch|op[3:0] 00 rs[1:0]|
+|jump/branch|op[3:0] mode[1:0] rs[1:0]|
 |reg-mem load/store|op[3:0] rd[1:0] rs[1:0]|
 
 |registers|type|
