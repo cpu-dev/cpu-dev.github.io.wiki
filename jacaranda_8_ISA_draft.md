@@ -1,7 +1,7 @@
 # jacaranda-8 ISA
 
 
-## difinitions
+## definitions
 |Instruction type|field|
 |----------------|-|
 |reg-imm load/store|op[3:0] imm[3:0]|
